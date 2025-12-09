@@ -4,17 +4,20 @@
   --gold: #dca85f;
   --choco: #7b4b28;
   --blue: #b7d8e6;
+  --pink: #ffe1f0;
 }
 
+/* Fondo general rosado */
 body {
-  background-color: var(--cream);
+  background: linear-gradient(135deg, #ffbfd9 0%, #ffe1f0 70%, #fffaf5 100%);
   color: var(--brown);
 }
 
 /* Utilidades */
 .text-brown { color: var(--brown); }
 .text-gold { color: var(--gold); }
-.bg-cream { background-color: var(--cream); }
+/* Deja pasar el degradado */
+.bg-cream { background-color: transparent; }
 
 .btn-brown {
   background-color: var(--brown);
@@ -39,10 +42,10 @@ body {
   color: #fff;
 }
 
-/* Hero */
+/* Hero rosado (mismo degradado que el body para continuidad) */
 .hero {
   min-height: 90vh;
-  background: linear-gradient(135deg, var(--blue), var(--cream));
+  background: linear-gradient(135deg, #ffbfd9 0%, #ffe1f0 70%, #fffaf5 100%);
   color: var(--brown);
 }
 
@@ -74,10 +77,56 @@ body {
 }
 
 /* Galería */
+#galeria {
+  background: linear-gradient(135deg, #ffbfd9 0%, #ffe1f0 70%, #fffaf5 100%);
+}
 #galeria img {
   border-radius: 15px;
   transition: transform 0.3s ease;
 }
 #galeria img:hover {
   transform: scale(1.05);
+}
+
+/* Títulos en negro */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #000 !important;
+}
+
+/* Banner comunidad con fondo */
+.banner-comunidad {
+  background-image: url("img/fondo-comunidad.jpeg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Fondo para la página del corto (video) */
+.corto-page {
+  background-image: url("img/fondo-comunidad.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.corto-page footer {
+  background-color: transparent !important;
+}
+
+.corto-page .navbar-transparent {
+  background-color: transparent !important;
+  box-shadow: none;
+}
+
+/* Links del navbar más oscuros */
+.navbar .nav-link {
+  color: #222 !important;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  color: #000 !important;
 }
